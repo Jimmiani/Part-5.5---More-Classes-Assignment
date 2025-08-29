@@ -12,11 +12,11 @@ namespace Part_5._5___More_Classes_Assignment
         private int _roll;
         private int _sides;
 
-        // Random roll, 6 sides
+        // Random roll, 9 sides
         public Die()
         {
             _generator = new Random();
-            _sides = 6;
+            _sides = 9;
             _roll = _generator.Next(1, _sides + 1);
         }
 
